@@ -1,0 +1,6 @@
+{
+  "name": "SyncDesk",
+  "description": "A mobile-optimized inventory management system with real-time stock synchronization and low-stock push notifications. Featuring a Geometric Balance design theme for professional clarity.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
